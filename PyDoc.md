@@ -1,0 +1,1 @@
+PyDoc dla języka Python tworzy dokument HTML lub Python'owski plik pomocy terminalowej
