@@ -1,0 +1,1 @@
+Sphinx dla języka Python tworzy witrynę dokumentacji
